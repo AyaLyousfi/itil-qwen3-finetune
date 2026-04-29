@@ -1,0 +1,8 @@
+models/
+outputs/
+*.jsonl
+*.gguf
+checkpoints/
+__pycache__/
+.env
+wandb/
